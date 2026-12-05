@@ -46,6 +46,7 @@
 - **[Litematic Viewer](https://github.com/zaixiZaixiSJTU/Litematic_viewer)** — 在 SJMCL 中本地解析并交互式预览 Litematica 原理图。
 - **[Log Probe](https://github.com/YoshinoHdq/sjmcl-log-probe)** — 分析 Minecraft 错误日志，识别常见问题并提供解决建议。
 - **[MineNote](https://github.com/YoshinoHdq/SJMCL-MineNotes)** — 功能比较简单的小记事本。
+- **[Shared Folders](https://github.com/KujouShiori/SJMCL-SharedFolders)** — 在多个版本隔离实例之间共享截图、资源包、光影包与投影，支持自定义目录和目录联接。
 - **[SJMCL ConfigMigrator](https://github.com/DAYOREAM-temp/SJMCL.ConfigMigrator)** — 预览并迁移 PCL2 / PCL-CE 的全局与实例专属设置到 SJMCL，支持添加第三方验证服务器。
 - **[SJMCL Pull Request Reminder](https://github.com/sdfwss/sjmcl-pullrequest-reminder)** — 提醒处理 SJMCL 拉取请求的扩展
 - **[Streak Calendar](https://github.com/Chang-Yo/StreakCalendar)** — 一个记录 Minecraft 游戏活跃度的日历扩展
